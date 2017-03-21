@@ -1,4 +1,4 @@
-See the README for setup instructions.
+See the [README](https://github.com/bazelbuild/buildifier/blob/master/README.md) for setup instructions.
 
 ## Editor integration
 
