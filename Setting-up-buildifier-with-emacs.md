@@ -32,7 +32,7 @@ To automatically run buildifier when emacs saves a BUILD file, add the following
               (insert (cdr result)))
           (warn "%s failed: %s" buildifier-bin (cdr result)))
         (goto-char p)
-        (delete-file path nil)))))
+        (delete-file tmp nil)))))
 
 (add-hook 'before-save-hook 'buildifier)
 ```
